@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Damie ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="top-bar">
+    <p>FROM REENA</p>
+    <span>𑣲𝄞</span>
+  </header>
+
+  <main class="hero">
+
+    <p class="eyebrow">⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</p>
+
+    <h1>Happy Birthday <em>Ilhamku</em></h1>
+
+    <p class="intro">
+      MAY ALL YOUR DREAMS COME THROUGH.
+    </p>
+
+    <button id="begin-button">
+      Click Here ♡
+    </button>
+
+    <p class="birthday-note">
+      I love you, always.
+    </p>
+<div class="photo-gallery">
+
+  <div class="couple-photo">
+    <img src="us.jpeg.jpeg" alt="Our first picture">
+  </div>
+
+  <div class="couple-photo">
+    <img src="bloop.jpg" alt="Our favourite picture">
+  </div>
+
+  <div class="couple-photo">
+    <img src="cake.jpeg" alt="Another favourite picture">
+  </div>
+
+</div>
+
+    <!-- ENVELOPE SECTION -->
+    <section class="letter-section" id="letter" hidden>
+
+      <p class="eyebrow">✦ SEALED WITH LOVE ✦</p>
+
+      <h2>A letter for you.</h2>
+
+      <p class="letter-hint">
+        Click the letter to open
+      </p>
+
+      <button class="envelope" id="envelope"
+        aria-label="Open your letter">
+
+        <span class="envelope-flap"></span>
+        <span class="envelope-front">♡</span>
+        <span class="envelope-label">
+          To my dearest Damie
+        </span>
+
+      </button>
+
+      <!-- ACTUAL LETTER -->
+      <article class="letter-paper" id="letter-paper" hidden>
+
+        <button class="close-letter" id="close-letter">
+          Close ×
+        </button>
+
+        <h3>To my dearest Adam Ilham,</h3>
+
+        <p>Happiest Birthday to my dearest lover, Adam Ilhamku. As always I pray for your heart to be filled with utter joy, love, and patience. As well as I pray for you to be blessed with the abundance of rizq to flow endlessly like the waters in the sea. Your character truly stuck to the meaning of your name, Adam Ilham. You are smart, creative, witty and you are able to think ahead. Other than that, you are a ray of sunshine, your cheeky smile and goofy humour alone shows that you radiate joy to the people around you. However, you are also respectful and loving to people who are important to you. I admire your personality so much and I am sure anybody who knows you are lucky.</p>
+
+        <p>To the younger Adam Ilhamku, you truly grew into a fine gentleman and I can see that you always try to become better every single day. I am very proud of all the things you have accomplished in your life and for all the unfortunate parts that you have been through? It all happens for a reason, may you learned your lessons and I am glad that you exist because you truly are a gift to this world. You are precious okay? Keep being kind, strong and the sensitive-hearted person you are okay? The softness you have? Never ever be ashamed of that. That makes you the man you are today, not any less.</p>
+
+        <p>To the future Adam Ilhamku, never forget home no matter how far you are, never forget your people. Just like how swallows will always fly back to return to where their nest is. Be faithful to Allah, your religion and your loved ones. We will always have your back to support you no matter what okay? Cherish every moment and experience whether it being the up or the downs, appreciate every single minute of your life.</p>
+
+        <p>It’s such a lovely opportunity to be a part of your life.</p>
+
+        <p>I love so ardently my kesayangan 🤍</p>
+
+      </article>
+
+    </section>
+    <section class="memories-section">
+  <h2>Little Pieces of You ♡</h2>
+  <p class="memories-subtitle">Six little snapshots of my favourite person.</p>
+
+  <div class="six-memory-gallery">
+    <div class="six-memory-card" onclick="openSixMemory(0)">
+      <img src="baby.jpg" alt="Baby">
+      <p>baby damie ♡</p>
+    </div>
+
+    <div class="six-memory-card" onclick="openSixMemory(1)">
+      <img src="biker.jpg" alt="Biker">
+      <p>biker damie ♡</p>
+    </div>
+
+    <div class="six-memory-card" onclick="openSixMemory(2)">
+      <img src="happy.jpg" alt="Happy">
+      <p>happy damie ♡</p>
+    </div>
+
+    <div class="six-memory-card" onclick="openSixMemory(3)">
+      <img src="rockstar.jpg" alt="Rockstar">
+      <p>rockstar damie ♡</p>
+    </div>
+
+    <div class="six-memory-card" onclick="openSixMemory(4)">
+      <img src="smart.jpg" alt="Smart">
+      <p>elegant damie ♡</p>
+    </div>
+
+    <div class="six-memory-card" onclick="openSixMemory(5)">
+      <img src="nerdy.jpg" alt="Nerdy">
+      <p>nerdy damie ♡</p>
+    </div>
+  </div>
+</section>
+
+<div class="six-memory-popup" id="sixMemoryPopup" onclick="closeSixMemory()">
+  <button class="six-memory-close" onclick="closeSixMemory()">×</button>
+  <img id="sixMemoryImage" src="" alt="Memory enlarged">
+  <p id="sixMemoryCaption"></p>
+</div>
+
+  </main>
+
+  <footer>
+    <p>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
